@@ -1,0 +1,12 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "Omar Fadel",
+    "email": "omar.97.fadel@gmail.com"
+  },
+  "metadata": {
+    "description": "A collection of Claude Code mods (plugins).",
+    "version": "0.1.0"
+  },
+  "plugins": []
+}

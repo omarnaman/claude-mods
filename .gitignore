@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+# Local Claude Code settings and eval output
+.claude/settings.local.json
+**/evals/results/
