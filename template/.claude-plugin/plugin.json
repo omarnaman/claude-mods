@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "mod-template",
+  "version": "0.1.0",
+  "description": "TODO: one sentence on what this mod does for the person using it.",
+  "author": {
+    "name": "Omar Fadel"
+  },
+  "types": "./types.d.ts"
+}

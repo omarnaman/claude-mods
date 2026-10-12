@@ -1,6 +1,7 @@
 # claude-mods
 
-A Claude Code plugin marketplace. Each mod is a self-contained plugin under `plugins/`.
+A Claude Code plugin marketplace. Each mod is a self-contained plugin under `plugins/`;
+`template/` is the starting point for new ones.
 
 ## Mods
 
@@ -13,6 +14,7 @@ A Claude Code plugin marketplace. Each mod is a self-contained plugin under `plu
 ```
 .claude-plugin/
   marketplace.json        # lists every mod in this repo
+template/                 # placeholder mod to copy for new mods (not listed)
 plugins/
   <mod-name>/
     .claude-plugin/
@@ -45,6 +47,4 @@ claude plugin tag plugins/<mod-name>            # tag a release (<name>--v<versi
 
 ## Adding a mod
 
-1. Create `plugins/<new-mod>/.claude-plugin/plugin.json`.
-2. Add an entry to `.claude-plugin/marketplace.json` with `"source": "./plugins/<new-mod>"`.
-3. Run `claude plugin validate .`.
+Copy `template/` to `plugins/<new-mod>` and follow [template/README.md](template/README.md).

@@ -1,0 +1,4 @@
+{
+  "description": "TODO: what this mod's hooks module does.",
+  "modules": ["./register.tsx"]
+}
