@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "typing-drill",
+  "version": "0.1.0",
+  "description": "While Claude implements a feature, it queues the most instructive snippets of the new code as typing exercises you type in a pane.",
+  "author": {
+    "name": "Omar Fadel"
+  },
+  "types": "./types.d.ts"
+}

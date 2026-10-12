@@ -1,0 +1,4 @@
+{
+  "description": "Registers the snippet tool for Claude and draws the typing drill pane.",
+  "modules": ["./register.tsx"]
+}

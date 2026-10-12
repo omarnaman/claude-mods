@@ -2,6 +2,12 @@
 
 A Claude Code plugin marketplace. Each mod is a self-contained plugin under `plugins/`.
 
+## Mods
+
+| Mod | What it does |
+|---|---|
+| [typing-drill](plugins/typing-drill) | While Claude implements a feature, it queues the most instructive snippets of the new code as typing exercises you type in a pane. |
+
 ## Layout
 
 ```

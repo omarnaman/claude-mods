@@ -8,5 +8,12 @@
     "description": "A collection of Claude Code mods (plugins).",
     "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "typing-drill",
+      "source": "./plugins/typing-drill",
+      "description": "While Claude implements a feature, it queues the most instructive snippets of the new code as typing exercises you type in a pane.",
+      "version": "0.1.0"
+    }
+  ]
 }
