@@ -8,7 +8,7 @@ A Claude Code plugin marketplace. Each mod is a self-contained plugin under `plu
 | Mod | What it does |
 |---|---|
 | [typing-drill](plugins/typing-drill) | While Claude implements a feature, it queues the most instructive snippets of the new code as typing exercises you type in a pane. |
-| [agent-todo](https://github.com/omarnaman/agentTODO) | Shared todo lists for agents and people: MCP tools, planning skills, and a live list panel beside the chat. Lives in its own repository (`plugin/`), and needs the Agent Todo service running on your network. |
+| [agent-todo](plugins/agent-todo) | Shared todo lists for agents and people: MCP tools, planning skills, and a live list panel beside the chat. A git submodule of [agentTODO](https://github.com/omarnaman/agentTODO) (the plugin is its `plugin/` folder); needs the Agent Todo service running on your network. |
 
 ## Layout
 
@@ -27,6 +27,18 @@ plugins/
     .mcp.json                 # optional
     evals/                    # optional, for `claude plugin eval`
     README.md
+```
+
+## Submodules
+
+Some mods live in their own repositories and are included here as git submodules (e.g.
+`plugins/agent-todo`). Clone with `git clone --recurse-submodules`, or run
+`git submodule update --init` in an existing clone. To release a new version of such a mod,
+bump the submodule to the new commit and push this repository:
+
+```sh
+git submodule update --remote plugins/agent-todo
+git commit -am "Update agent-todo" && git push
 ```
 
 ## Install

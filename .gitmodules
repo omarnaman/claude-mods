@@ -1,0 +1,3 @@
+[submodule "plugins/agent-todo"]
+	path = plugins/agent-todo
+	url = https://github.com/omarnaman/agentTODO.git
