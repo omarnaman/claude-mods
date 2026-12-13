@@ -8,6 +8,7 @@ A Claude Code plugin marketplace. Each mod is a self-contained plugin under `plu
 | Mod | What it does |
 |---|---|
 | [typing-drill](plugins/typing-drill) | While Claude implements a feature, it queues the most instructive snippets of the new code as typing exercises you type in a pane. |
+| [agent-todo](https://github.com/omarnaman/agentTODO) | Shared todo lists for agents and people: MCP tools, planning skills, and a live list panel beside the chat. Lives in its own repository (`plugin/`), and needs the Agent Todo service running on your network. |
 
 ## Layout
 

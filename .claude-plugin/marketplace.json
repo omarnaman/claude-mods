@@ -14,6 +14,17 @@
       "source": "./plugins/typing-drill",
       "description": "While Claude implements a feature, it queues the most instructive snippets of the new code as typing exercises you type in a pane.",
       "version": "0.1.0"
+    },
+    {
+      "name": "agent-todo",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/omarnaman/agentTODO.git",
+        "path": "plugin"
+      },
+      "description": "Shared todo lists for agents and operators: MCP tools, a planning skill, and a live list panel beside the chat. Needs the Agent Todo service (see its repository).",
+      "version": "0.1.0",
+      "homepage": "https://github.com/omarnaman/agentTODO"
     }
   ]
 }
